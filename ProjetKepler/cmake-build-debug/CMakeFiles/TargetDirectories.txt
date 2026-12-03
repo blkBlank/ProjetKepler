@@ -1,3 +1,0 @@
-/mnt/c/Users/root/CLionProjects/VraiProjetCIR1Groupe2/cmake-build-debug/CMakeFiles/VraiProjetCIR1Groupe2.dir
-/mnt/c/Users/root/CLionProjects/VraiProjetCIR1Groupe2/cmake-build-debug/CMakeFiles/edit_cache.dir
-/mnt/c/Users/root/CLionProjects/VraiProjetCIR1Groupe2/cmake-build-debug/CMakeFiles/rebuild_cache.dir

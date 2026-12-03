@@ -1,4 +1,0 @@
-/usr/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G "Unix Makefiles" -S /mnt/c/Users/root/CLionProjects/VraiProjetCIR1Groupe2 -B /mnt/c/Users/root/CLionProjects/VraiProjetCIR1Groupe2/cmake-build-debug
--- Configuring done (1.1s)
--- Generating done (7.8s)
--- Build files have been written to: /mnt/c/Users/root/CLionProjects/VraiProjetCIR1Groupe2/cmake-build-debug
